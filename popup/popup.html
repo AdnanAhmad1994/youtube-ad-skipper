@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Ad Skipper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M23 12C23 18.0751 18.0751 23 12 23C5.92487 23 1 18.0751 1 12C1 5.92487 5.92487 1 12 1C18.0751 1 23 5.92487 23 12Z" stroke="currentColor" stroke-width="2"/>
+          <path d="M16 12L10 8V16L16 12Z" fill="currentColor"/>
+        </svg>
+        <h1>Ad Skipper</h1>
+      </div>
+      <span class="version">v1.0.0</span>
+    </header>
+
+    <!-- Main Toggle -->
+    <section class="main-toggle">
+      <div class="toggle-info">
+        <span class="toggle-label">Enable Ad Skipper</span>
+        <span class="toggle-status" id="statusText">Active</span>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="enableToggle" checked>
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <!-- Stats Card -->
+    <section class="stats-card">
+      <div class="stat">
+        <span class="stat-value" id="skipCount">0</span>
+        <span class="stat-label">Ads Skipped</span>
+      </div>
+      <button class="reset-btn" id="resetBtn" title="Reset counter">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+          <path d="M3 3v5h5"/>
+        </svg>
+      </button>
+    </section>
+
+    <!-- Options -->
+    <section class="options">
+      <h2 class="section-title">Options</h2>
+      
+      <div class="option-row">
+        <div class="option-info">
+          <span class="option-label">Mute ads</span>
+          <span class="option-desc">Silence ads while they play</span>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="muteToggle" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      
+      <div class="option-row">
+        <div class="option-info">
+          <span class="option-label">Speed up ads</span>
+          <span class="option-desc">Play unskippable ads at 16x</span>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="speedToggle" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Not an ad blocker • Supports creators</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
